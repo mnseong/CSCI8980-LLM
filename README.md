@@ -35,7 +35,7 @@ NUM_GPUS_PER_NODE=1 \
     bash scripts/VLM_3R/train_failure_aware_ablation.sh
 ```
 
-## v2 Inference (held-out, leakage-free evaluation)
+## v2 Inference (held-out evaluation)
 
 ```bash
 # 1. Run the trained checkpoint under all three guidance conditions
